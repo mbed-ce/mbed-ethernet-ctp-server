@@ -59,6 +59,9 @@ int main()
 
     emac_if_set_ctp_server_enabled(true);
 
+    // Uncomment to print each frame processed by the application
+	// SET_TRACE_LEVEL(TRACE_SEND | TRACE_ETH_FRAMES | TRACE_SUCCESS | TRACE_FAILURE);
+
     worker_loop_link_up_wait();
 
     printf("echo server started successfully\r\n\r\n");
