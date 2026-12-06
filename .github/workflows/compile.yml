@@ -14,7 +14,7 @@ jobs:
         mbed_target: 
           # Change the below to match the target you want to compile the project for.
           - LPC1768
-          - K64F
+          - FRDM_K64F
     
     steps:
       - name: Checkout
